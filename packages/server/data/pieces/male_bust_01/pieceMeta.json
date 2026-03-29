@@ -1,0 +1,32 @@
+{
+  "id": "male_bust_01",
+  "title": "Male Bust 01",
+  "artist": "emiryscn",
+  "description": "Study of primary and secondary forms in a male bust.",
+  "createdAt": "2026-03-26",
+  "thumbnail": "frames/stage_05/clay/angle_030.webp",
+  "angleCount": 60,
+  "modes": ["clay", "matcap", "wire"],
+  "stages": [
+    { "index": 0, "label": "Primary forms blocked in", "frameCount": 60 },
+    { "index": 1, "label": "Secondary forms resolved", "frameCount": 60 },
+    { "index": 2, "label": "Surface detail added", "frameCount": 60 },
+    { "index": 3, "label": "Final polish", "frameCount": 60 }
+  ],
+  "model": "model.glb",
+  "tags": ["bust", "male", "anatomy"],
+  "software": ["ZBrush", "Blender"],
+  "renderEngine": "Cycles",
+  "polycount": 4200000,
+  "duration": 14,
+  "category": "anatomy",
+  "difficulty": "intermediate",
+  "featured": true,
+  "annotations": [
+    { "stageIndex": 1, "text": "Committed to the brow ridge angle here" },
+    {
+      "stageIndex": 3,
+      "text": "Shifted the jaw wider after checking references"
+    }
+  ]
+}

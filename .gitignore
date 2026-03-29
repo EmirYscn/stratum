@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+build/
+
+# env files
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vite
+*.local
+
+# data — don't commit renders, only commit pieceMeta.json files
+packages/server/data/pieces/**/frames/
+packages/server/data/pieces/**/model.glb
